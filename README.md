@@ -32,17 +32,13 @@ This project is a complete hardware and firmware solution for commercial and sem
 
 ### 🖼️ Project Gallery
 
-> **1. Final Assembled Product**
-> ![Final Product](docs/final_product.jpg)
-> *Fully assembled egg incubator controller mounted in its final enclosure, ready for field deployment.*
+**1. Final Assembled Product – Front View (Powered On)**
+![Final Product Running](Docs/final_product_running.jpg)
 
-> **2. Assembled PCB – Top View**
-> ![PCB Top View](docs/pcb_top.jpg)
-> *Top view of the assembled PCB showing the relay section (Millon base), ULN2003 driver, triac section, RJ11 sensor connector, SWD header, and Phoenix terminals.*
+| 2. Front View (Powered Off) | 3. Rear View – Wiring and Connectors |
+| :---: | :---: |
+| ![Front View Powered Off](Docs/final_product_front.jpg) | ![Rear View Terminals](Docs/final_product_back.jpg) |
 
-> **3. PCB Layout / Routing Overview**
-> ![PCB Layout](docs/pcb_layout.jpg)
-> *PCB layout highlighting the single-layer design, top-layer jumper traces, two-stage power routing, and isolation between high-voltage and low-voltage sections.*
 
 ### 🧩 System Block Diagram
 
@@ -90,3 +86,11 @@ flowchart TB
     RELAY --> OUT220["220V Outputs<br/>(Phoenix Terminals)"]
     TRIAC --> OUT220
     FAN220 --> OUT220
+  ```
+---
+### 📄 License
+
+This project is licensed under the **Apache License 2.0**. 
+See the [LICENSE](LICENSE) file for the full license text.
+
+Copyright © 2026 Mohammad Ali Abbasi and Mohammad Reza Zourmand.
