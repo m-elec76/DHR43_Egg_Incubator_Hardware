@@ -86,7 +86,21 @@ flowchart TB
     RELAY --> OUT220["220V Outputs<br/>(Phoenix Terminals)"]
     TRIAC --> OUT220
     FAN220 --> OUT220
-  ```
+```
+  ### 📐 Enclosure and Physical Dimensions
+
+The controller is housed in a standard industrial panel-mount enclosure (Model 9672, Black ABS).
+
+| Parameter | Specification |
+|---|---|
+| **Model** | 9672 Black (Standard 96×96 mm Panel-Mount) |
+| **External Dimensions** | 82 × 96 × 96 mm |
+| **Mounting Hole Spacing** | 61 × 61 mm |
+| **Material** | ABS Plastic (High corrosion resistance) |
+| **Included Accessories** | Body, Front Panel, Rear Panel, Mounting Clips, Screws |
+| **Front Panel Cutouts** | Custom CNC/laser cutouts for 2×16 LCD and 4 control buttons |
+
+> **Note:** The front panel is custom-cut for the 2×16 LCD, 4 LEDs, and 3 push buttons, while the rear panel is cut for a 10-pin Phoenix terminal block, a DC jack, and a 2-pin telecom socket.
 ---
 ### 📄 License
 
