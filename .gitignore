@@ -1,0 +1,21 @@
+# Altium Designer
+
+# Auto-generated folders
+History/
+Project Logs*/
+Project Outputs*/
+__Previews/
+
+# Log and report files
+*.log
+Status Report.txt
+*.PcbDoc.htm
+*.SchDocPreview
+
+# Lock and temporary files
+*.ldb
+.~lock.*
+*.DesWrk
+
+# Project Structure file (uncomment if it constantly changes)
+# *.PrjPcbStructure
